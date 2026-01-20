@@ -6,3 +6,27 @@ body#tinymce.wp-editor {
 body#tinymce.wp-editor a {
     color: #5E5340;
 }
+
+body#tinymce.wp-editor ul,
+body#tinymce.wp-editor ol {
+    margin: 0 0 1.5em 1.5em;
+    padding: 0;
+}
+
+body#tinymce.wp-editor ul {
+    list-style: disc;
+}
+
+body#tinymce.wp-editor ol {
+    list-style: decimal;
+}
+
+body#tinymce.wp-editor li {
+    margin-bottom: 0.5em;
+}
+
+body#tinymce.wp-editor li > ul,
+body#tinymce.wp-editor li > ol {
+    margin-bottom: 0;
+    margin-left: 1.5em;
+}
